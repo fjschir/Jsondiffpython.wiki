@@ -6,20 +6,20 @@ Hier findest du eine Schritt-für-Schritt-Anleitung, wie du dies mit einem Pytho
 Schritt 1: Skriptvorbereitung
 Erstelle eine neue Python-Datei, z.B. diff_json.py. In dieser Datei werden wir den Code schreiben, um die beiden JSON-Dateien zu vergleichen.
 Du solltest zwei JSON-Dateien haben, die du vergleichen möchtest. Beispielhafte Strukturen sind:
-datei1.json
-[
-    {"ObjektNr": 1, "Key": "Schlüssel1", "Value": 1},
-    {"ObjektNr": 2, "Key": "Schlüssel2", "Value": "Wert2"},
-    {"ObjektNr": 3, "Key": "Schlüssel3", "Value": "Wert3"}
-]
+`datei1.json`
+`[`
+    `{"ObjektNr": 1, "Key": "Schlüssel1", "Value": 1},`
+    `{"ObjektNr": 2, "Key": "Schlüssel2", "Value": "Wert2"},`
+    `{"ObjektNr": 3, "Key": "Schlüssel3", "Value": "Wert3"}`
+`]`
 
-datei2.json:
-[
-    {"ObjektNr": 1, "Key": "Schlüssel1", "Value": 1.0000000},
-    {"ObjektNr": 2, "Key": "Schlüssel2", "Value": "Wert2"},
-    {"ObjektNr": 34, "Key": "Schlüssel3", "Value": "Wert3"},
-    {"ObjektNr": 4, "Key": "Schlüssel3", "Value2": "Wert1"}
-]
+`datei2.json:`
+`[`
+    `{"ObjektNr": 1, "Key": "Schlüssel1", "Value": 1.0000000},`
+    `{"ObjektNr": 2, "Key": "Schlüssel2", "Value": "Wert2"},`
+    `{"ObjektNr": 34, "Key": "Schlüssel3", "Value": "Wert3"},`
+    `{"ObjektNr": 4, "Key": "Schlüssel3", "Value2": "Wert1"}`
+`]`
 
 Schritt 2: Python-Skript zum Vergleich erstellen
 Hier ist das Python-Skript, das du in deiner Datei speichern kannst:
